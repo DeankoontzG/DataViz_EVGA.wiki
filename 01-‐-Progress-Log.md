@@ -14,4 +14,4 @@ The project will be divided into the following phases, each with its own dedicat
 ### [**Step 2 - Project Scoping Document**](https://github.com/DeankoontzG/DataViz_EVGA/wiki/03-%E2%80%90-Step-2-%E2%80%90-Project-Scoping)
 *EVGA Team*  
 **Date**: 19/11/2025
-**Status**: In Progress
+ **Status**: In Progress
