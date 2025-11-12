@@ -3,9 +3,11 @@ By Anh Duy, Guilhem Dupuy, Edgar Demeude, Vincent ABCD
 
 ## Introduction
 
-Welcome to the EVGA Team's project page. We are a group of students from the Lyon 1 M2 DataViz program working on a data visualization project. The primary objective of our project is to create insightful and interactive visualizations based on the **Water Efficiency Dataset for African Countries.**
+Welcome to the EVGA Team's project page. We are a group of students from the Lyon 1 M2 DataViz program working on a data visualization project. The primary objective of our project is to create insightful and interactive visualizations based on the **Water Efficiency Dataset for African Countries**, which contains data on various water efficiency indicators across different African nations. This dataset is available on [[HuggingFace](https://huggingface.co/datasets/masterlion/WaterEfficientDatasetForAfricanCountries/blob/main/water_efficiency_dataset_card.md)].
 
 Our goal is to use data-driven design to highlight key trends and insights related to water usage and efficiency in various African countries. These visualizations will aim to inform and educate a wide public, and to be understandable by any non-expert person.
+
+Our primary dataset is the Water Efficiency Dataset for African Countries, 
 
 ## Project Goals
 
@@ -32,10 +34,6 @@ Enable users to explore the data through various views (e.g., time series, compa
 Keep track of the project progress in this Wiki.
 
 Document every major step of the project, including data preprocessing, design decisions, challenges faced, and milestones achieved.
-
-## Dataset
-
-Our primary dataset is the Water Efficiency Dataset for African Countries, which contains data on various water efficiency indicators across different African nations. This dataset is available on [[HuggingFace](https://huggingface.co/datasets/masterlion/WaterEfficientDatasetForAfricanCountries/blob/main/water_efficiency_dataset_card.md)].
 
 
 ## Final Deliverables:
