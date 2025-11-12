@@ -11,6 +11,3 @@ The project will be divided into the following phases, each with its own dedicat
 **Date**: 12/11/2025  
 **Status**: Completed 
 
-https://github.com/DeankoontzG/DataViz_EVGA/wiki/02-%E2%80%90-Step-1-%E2%80%90-Dataset-Selection-and-Initial-Questions
-
-
