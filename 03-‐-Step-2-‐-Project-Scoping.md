@@ -83,14 +83,6 @@ These projects guide our visualization strategy but leave space for improvement,
 - **Reccurent work sessions**, split between remote autonomous sessions and group sessions.
 - **Peer review sessions:** Each milestone will be tested by another group for feedback.
 
-### Roles
-| Member | Shared Responsibilities |
-|---------|-------------|--------------------------|
-| **Anh Duy** | All contribute to visualization design and debugging |
-| **Guilhem Dupuy** | All contribute to visualization design and debugging |
-| **Edgar Demeude** | All contribute to visualization design and debugging |
-| **Vincent ABCD** | All contribute to visualization design and debugging |
-
 ---
 
 ## 6. Initial Design Sketches
