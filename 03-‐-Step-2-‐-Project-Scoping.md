@@ -8,11 +8,9 @@
 
 ## 1. Problem Statement – What Problem Are We Addressing?
 
-As future researchers in Artificial Intelligence, we are deeply concerned about the **environmental impact of AI systems**, which is often discussed but remains difficult to **measure and visualize precisely**. Energy consumption and water usage in data centers — key infrastructures powering AI — are major contributors to this impact.  
+### What is the problem addressed / what need do you meet?
 
-Our project builds upon *A Water Efficiency Dataset for African Data Centers* and the research work of its original authors. Through this project, we aim to **analyze and visualize water efficiency data across African data centers and countries**, exploring how climate conditions, energy consumption, and water usage interact.
-
-The ultimate goal is to **make these relationships tangible and understandable** through interactive visualizations that reveal patterns, regional disparities, and express in an easily understandable way the impact of various LLMs (GPT4, Lama) on water and energy consumption.
+While the carbon footprint of Artificial Intelligence is widely discussed, its **water footprint** remains a critical "blind spot." Data centers consume massive amounts of freshwater for direct cooling (Scope 1) and rely on water-intensive electricity generation (Scope 2). This issue is particularly acute in Africa, a continent facing severe water scarcity yet undergoing rapid digital infrastructure expansion. There is currently no interactive tool that allows stakeholders to explore the trade-offs between AI performance (e.g., GPT-4 vs. Llama-3) and local water scarcity. Our project addresses the need to **make invisible environmental costs tangible**, transforming abstract metrics like "Water Usage Effectiveness" (WUE) into actionable insights for decision-makers and researchers.
 
 ---
 
