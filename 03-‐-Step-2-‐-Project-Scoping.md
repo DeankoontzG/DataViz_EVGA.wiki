@@ -56,9 +56,11 @@ Our visualization is designed for:
 - GeoJSON: African country boundaries (e.g., from geopostcodes or Natural Earth) to generate the choropleth map.
 - LLM Inference Metrics: Data on token generation speed and energy cost from the accompanying research by Li et al..
 
-### Data Fusion Strategy: We will merge the Shumba et al. CSV data with the GeoJSON utilizing the ISO-3 country codes as the primary key.
+### Data Fusion Strategy
+- We will merge the Shumba et al. CSV data with the GeoJSON utilizing the ISO-3 country codes as the primary key.
 
-### Backup Plan: If the granular hourly data proves too heavy for client-side rendering (D3.js), we will pre-aggregate the data into monthly averages using Python (Pandas) to ensure smooth performance in the browser.
+### Backup Plan
+- If the granular hourly data proves too heavy for client-side rendering (D3.js), we will pre-aggregate the data into monthly averages using Python (Pandas) to ensure smooth performance in the browser.
 
 ---
 
