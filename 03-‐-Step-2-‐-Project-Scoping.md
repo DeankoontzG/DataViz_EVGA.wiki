@@ -8,7 +8,6 @@
 
 ## 1. Problem Statement – What Problem Are We Addressing?
 
-### What is the problem addressed / what need do you meet?
 
 While the carbon footprint of Artificial Intelligence is widely discussed, its **water footprint** remains a critical "blind spot." Data centers consume massive amounts of freshwater for direct cooling (Scope 1) and rely on water-intensive electricity generation (Scope 2). This issue is particularly acute in Africa, a continent facing severe water scarcity yet undergoing rapid digital infrastructure expansion. There is currently no interactive tool that allows stakeholders to explore the trade-offs between AI performance (e.g., GPT-4 vs. Llama-3) and local water scarcity. Our project addresses the need to **make invisible environmental costs tangible**, transforming abstract metrics like "Water Usage Effectiveness" (WUE) into actionable insights for decision-makers and researchers.
 
