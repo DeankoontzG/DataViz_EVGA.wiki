@@ -18,47 +18,53 @@ While the carbon footprint of Artificial Intelligence is widely discussed, its *
 
 ### Target Audience
 Our visualization is designed for:
+- Our primary audience is Green IT Researchers and Environmental Policymakers operating in Africa.
 - **Researchers and students in Artificial Intelligence and sustainability**, who want to better understand and quantify the environmental footprint of AI infrastructures.  
-
 - **Policymakers, NGOs, and institutions** involved in digital sustainability and resource management across Africa.  
 
 
-### Key Tasks
-Users will be able to:
-1. **Compare** energy comsumption in African data centers accross different energy soucres and countries over time.
-2. **Explore** the **relationship between AI-related infrastructures, climate conditions, and water consumption**.
-3. **Identify** which **energy sources and regional contexts** contribute most to efficient or inefficient water use in data centers.  
+### Key Tasks (based on Munzner’s Typology)
 
-These tasks were chosen because they highlight the **environmental trade-offs at the intersection of AI, energy, and water**, offering valuable insights for both scientific research and sustainable policy design.
+1. Discover (Explore): Identify geographical "hotspots" where AI infrastructure puts the most pressure on local water resources.
 
+- Why important? It allows policymakers to visualize regional disparities that are hidden in global averages, such as the high water cost in steppe climate regions compared to the global average.
+
+2. Lookup (Search): Compare the water cost of specific LLM models (e.g., Llama-3-70B vs. GPT-4) for standardized tasks.
+
+- Why important? It concretizes the impact of model selection. For example, showing that writing a 10-page report with GPT-4 consumes ~60 liters of water vs. 0.7 liters for Llama-3 provides a striking metric for awareness.
+
+3. Correlate (Analyze): Understand the relationship between a country's energy mix (e.g., Hydro vs. Coal) and its indirect water consumption (Scope 2).
+
+- Why important? It reveals that low carbon emissions do not always mean low water usage (e.g., hydroelectricity is low-carbon but extremely water-intensive).
 
 ---
 
 ## 3. Data Sources
-
-### Main Dataset
-- **Name:** Water Efficiency Dataset for African Countries  
+### List of sources, interest, limits, and backup plan.
+### Primary Source:
+- **Dataset**: A Water Efficiency Dataset for African Data Centers (Shumba et al., NeurIPS 2024).
 - **Source:** [HuggingFace](https://huggingface.co/datasets/masterlion/WaterEfficientDatasetForAfricanCountries/blob/main/water_efficiency_dataset_card.md)  
+- **Interest**: This is the first-of-its-kind dataset providing hourly estimates of onsite (cooling) and offsite (electricity generation) water usage for 41 African countries. It directly links climate zones to WUE.
+- **Limits**: The data is aggregated at the national level or by climate region, lacking specific geolocation of individual data centers. Differences in measurement frequency and granularity between cities, no latidude & longitude coordinates for visual representation
 - **Content:**  
   - Weather Data: Air temperature, humidity, precipitation, wind speed, wet-bulb temperature, collected hourly from African cities.
   - Energy Data: Annual energy consumption data from various sources including renewables, fossil fuels, and nuclear power, measured in TWh.
   - Water Usage Efficiency: Direct and indirect water consumption data measured in liters per kilowatt-hour (L/KWh) for both cooling (onsite) and energy production (offsite).
-- **Strengths:** Comprehensive dataset with environmental and energy indicators.  
-- **Limitations:** Differences in measurement frequency and granularity between cities, no latidude & longitude coordinates for visual representation
 
-### Additional Data (Planned or Optional)
-- **Geographical Coordinates:** For map visualization (to be merged manually or via a standard ISO country list).  
-- *Optional* **Population and GDP data:** To contextualize efficiency metrics (from World Bank Open Data).
+### Secondary Sources (for Context):
 
-### Backup Plan
-If we face major data quality or coverage issues, we will:
-- Focus on a smaller subset of cities with the most complete data.
+- GeoJSON: African country boundaries (e.g., from geopostcodes or Natural Earth) to generate the choropleth map.
+- LLM Inference Metrics: Data on token generation speed and energy cost from the accompanying research by Li et al..
+
+### Data Fusion Strategy: We will merge the Shumba et al. CSV data with the GeoJSON utilizing the ISO-3 country codes as the primary key.
+
+### Backup Plan: If the granular hourly data proves too heavy for client-side rendering (D3.js), we will pre-aggregate the data into monthly averages using Python (Pandas) to ensure smooth performance in the browser.
 
 ---
 
 ## 4. Related Work
 
-| Reference | Description | Relevance / Possible Improvement |
+| Project / Reference | Interest for our Project | Potential Improvement (Our Gap)|
 |------------|-------------|----------------------------------|
 | **“Water and Energy Nexus Dashboard” (World Bank Open Data, 2022)** | Interactive dashboard exploring water and energy usage worldwide. | Provides inspiration for layout and color schemes; could be improved by adding deeper interactivity and African-specific focus. |
 | **“Africa Energy Outlook Visualization” (IEA, 2023)** | Visual report on African energy mix and projections. | Great example of storytelling; lacks integration of environmental or water-related indicators. |
@@ -70,16 +76,33 @@ These projects guide our visualization strategy but leave space for improvement,
 
 ## 5. Organization and Workflow
 
-### Communication Tools
-- **GitHub Repository & Wiki:** Pull & Branch tracking, versioning, and milestone tracking 
-- **Discord:** Daily communication and quick coordination.  
-- **Email:** For official documentation and file sharing.
-- **Jira (by Atlassian)** For task distribution & follow up, and progress tracking.
+### Communication & Tools:
 
-### Work Sessions (Planned)
-- **Weekly group meetings:** 30-min sessions to review progress and align on tasks.
-- **Reccurent work sessions**, split between remote autonomous sessions and group sessions.
-- **Peer review sessions:** Each milestone will be tested by another group for feedback.
+- Code & Tracking: GitHub (Issues for tasks, Wiki for documentation, Projects board for Kanban).   
+
+- Weekly Comms: Discord channel for quick synchronization.
+
+- Version Control: Strict "Feature Branch" workflow. No direct commits to main. Pull Requests (PR) required for all merges.
+
+### Work Sessions (Milestones):
+
+- Nov 12 - Nov 26: Data cleaning (Python) and Skeleton Setup (HTML/D3).
+
+- Nov 27 - Dec 10: Core Development (Map View & Charts).
+
+- Dec 11 - Dec 17: Interaction Implementation (Linking & Brushing).
+
+- Jan 06 - Jan 15: Polish, Storytelling (Scrollytelling), and Peer Review adjustments.
+
+### Roles:
+
+- Data Lead : Pre-processing Python scripts, CSV cleaning, JSON generation.
+
+- Vis Architect : D3.js core logic, scale definitions, map projection.
+
+- Interaction Designer : UI controls, event listeners, cross-view interactions.
+
+- Project Manager/Doc : Wiki maintenance, consistency check, final report.
 
 ---
 
