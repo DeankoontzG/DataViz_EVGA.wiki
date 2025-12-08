@@ -17,9 +17,9 @@ While the carbon footprint of Artificial Intelligence is widely discussed, its *
 
 ### Target Audience
 Our visualization is designed for:
-- Our primary audience is Green IT Researchers and Environmental Policymakers operating in Africa.
+- Green IT Researchers and Environmental Policymakers operating in Africa.
 - **Researchers and students in Artificial Intelligence and sustainability**, who want to better understand and quantify the environmental footprint of AI infrastructures.  
-- **Policymakers, NGOs, and institutions** involved in digital sustainability and resource management across Africa.  
+- **Individual IA users** currious to understand more about environmental impact of the tools they use almost everyday
 
 
 ### Key Tasks (based on Munzner’s Typology)
@@ -44,8 +44,8 @@ Our visualization is designed for:
 - **Dataset**: A Water Efficiency Dataset for African Data Centers (Shumba et al., NeurIPS 2024).
 - **Source:** [HuggingFace](https://huggingface.co/datasets/masterlion/WaterEfficientDatasetForAfricanCountries/blob/main/water_efficiency_dataset_card.md)  
 - **Interest**: This is the first-of-its-kind dataset providing hourly estimates of onsite (cooling) and offsite (electricity generation) water usage for 41 African countries. It directly links climate zones to WUE.
-- **Limits**: The data is aggregated at the national level or by climate region, lacking specific geolocation of individual data centers. Differences in measurement frequency and granularity between cities, no latidude & longitude coordinates for visual representation
-- **Content:**  
+- **Limits**: The data is sometimes aggregated at the national level or by climate region, lacking specific geolocation of individual data centers. Differences in measurement frequency and granularity between cities, no latidude & longitude coordinates for visual representation. Some african countries aren't represented in this dataset, and the data accuracy varies amongst countries.
+- **Content:**
   - Weather Data: Air temperature, humidity, precipitation, wind speed, wet-bulb temperature, collected hourly from African cities.
   - Energy Data: Annual energy consumption data from various sources including renewables, fossil fuels, and nuclear power, measured in TWh.
   - Water Usage Efficiency: Direct and indirect water consumption data measured in liters per kilowatt-hour (L/KWh) for both cooling (onsite) and energy production (offsite).
@@ -81,6 +81,8 @@ These projects guide our visualization strategy but leave space for improvement,
 
 - Code & Tracking: GitHub (Issues for tasks, Wiki for documentation, Projects board for Kanban).   
 
+- Jira (Atlassian) for project planning and tracking of the main deadlines.
+
 - Weekly Comms: Discord channel for quick synchronization.
 
 - Version Control: Strict "Feature Branch" workflow. No direct commits to main. Pull Requests (PR) required for all merges.
@@ -89,9 +91,9 @@ These projects guide our visualization strategy but leave space for improvement,
 
 - Nov 12 - Nov 26: Data cleaning (Python) and Skeleton Setup (HTML/D3).
 
-- Nov 27 - Dec 10: Core Development (Map View & Charts).
+- Nov 27 - Dec 17: Core Development (Map View & Charts).
 
-- Dec 11 - Dec 17: Interaction Implementation (Linking & Brushing).
+- Dec 18 - Dec 31: Interaction Implementation (Linking & Brushing).
 
 - Jan 06 - Jan 15: Polish, Storytelling (Scrollytelling), and Peer Review adjustments.
 
@@ -103,7 +105,7 @@ These projects guide our visualization strategy but leave space for improvement,
 
 - Interaction Designer : UI controls, event listeners, cross-view interactions.
 
-- Project Manager/Doc : Wiki maintenance, consistency check, final report.
+- Project Manager/Doc : Wiki maintenance, progress tracking, work synchronization, final report.
 
 ---
 
