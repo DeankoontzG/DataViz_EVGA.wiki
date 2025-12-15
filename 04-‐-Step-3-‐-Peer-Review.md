@@ -10,7 +10,7 @@ Le document de cadrage du projet Fast Fashion est accessible [ici](https://forge
 
 #### 2.1. Tâche 1 : Estimer situations financières et fréquences d’achat
 
-**Point d'Attention (Rigueur)** : La génération de données par vous mêmes en interrogeant vos connaissances personnelles est à notre avis une prise de risque, qui peut être très intéressante et payante si elle est bien cadrée. Comment comptez-vous vous assurer que l'échantillon initial (avant augmentation) est suffisamment grand, et représentatif ? Dans la mesure bien sûr de ce que l'on peut faire dans le cadre d'un projet de M2, votre méthodologie de collecte doit être scientifique.
+**Point d'Attention (Rigueur) :** La génération de données par vous mêmes en interrogeant vos connaissances personnelles est à notre avis une prise de risque, qui peut être très intéressante et payante si elle est bien cadrée. Comment comptez-vous vous assurer que l'échantillon initial (avant augmentation) est suffisamment grand, et représentatif ? Dans la mesure bien sûr de ce que l'on peut faire dans le cadre d'un projet de M2, votre méthodologie de collecte doit être scientifique.
 
 #### 2.2. Tâche 2 : Identifier magasins de Fast Fashion et analyser leur impact
 
