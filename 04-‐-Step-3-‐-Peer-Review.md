@@ -1,5 +1,7 @@
 # Peer Review : Document de Cadrage de Projet Fast Fashion
 
+Le document de cadrage du projet Fast Fashion est accessible [ici](https://forge.univ-lyon1.fr/datavizualisation/projet_data_vizualsation/-/wikis/Cadrage-du-Projet).
+
 ## 1. Problématique et Structure Générale
 **Point positif :** Le sujet est très intéressant et d'actualité. L'angle des "forts consommateurs" est pertinent.
 
