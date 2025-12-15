@@ -18,7 +18,7 @@ Le document de cadrage du projet Fast Fashion est accessible [ici](https://forge
 
 #### 2.3. Tâche 3 : Déterminer et visualiser le taux de carbone par achat & 3. Source des données :
 
-**Point d'Attention (Données) ** : Nous aurions aimé avoir plus d'informations sur vos données : quelles informations contiennent-elles ? Que pourrez-vous en extraire exactement pour vos visualisations ? Comment l'impact sera-t-il estimé par achat ? Nous vous conseillons de bien réfléchir en amont à ces questions, afin que votre projet soit aussi pertinent que possible.
+**Point d'Attention (Données) :** Nous aurions aimé avoir plus d'informations sur vos données : quelles informations contiennent-elles ? Que pourrez-vous en extraire exactement pour vos visualisations ? Comment l'impact sera-t-il estimé par achat ? Nous vous conseillons de bien réfléchir en amont à ces questions, afin que votre projet soit aussi pertinent que possible.
 
 ## 4. Travaux liés et 5. Organisation : 
 **Point positif** : organisation simple et efficace. Rien d'autre à signaler à ce niveau là.
