@@ -128,10 +128,9 @@ Below is a summary of the final three visualization concepts selected:
    - Highlights peaks in inefficiency or water usage.  
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b250fcfd-4c30-4e3f-a317-a61d0dcbb31f" width="45%" />
-  <img src="https://github.com/user-attachments/assets/95410c0a-7218-4ce9-9fc3-254dea4fd9e8" width="45%" />
+  <img src="https://github.com/user-attachments/assets/421ff510-300a-46fe-aaca-b5c50892f5d9" width="45%" />
+  <img src="https://github.com/user-attachments/assets/d63bcb3c-5a4e-4f7b-ad5b-0c2d945233b6" width="45%" />
 </p>
-
 
 ---
 
