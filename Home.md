@@ -1,3 +1,5 @@
+Welcome to the DataViz_EVGA wiki!
+
 # Project Overview - EVGA Team 
 By Anh Duy, Guilhem Dupuy, Edgar Demeude, Vincent ABCD
 
@@ -38,5 +40,3 @@ Document every major step of the project, including data preprocessing, design d
 
 ## Final Deliverable:
 * A fully interactive dashboard with multiple visualizations that allow users to explore the dataset dynamically.
-
-Welcome to the DataViz_EVGA wiki!
