@@ -127,8 +127,11 @@ Below is a summary of the final three visualization concepts selected:
    - Visualizes seasonal or monthly patterns in energy and water consumption.  
    - Highlights peaks in inefficiency or water usage.  
 
-![1000027978](https://github.com/user-attachments/assets/b250fcfd-4c30-4e3f-a317-a61d0dcbb31f)
-![PXL_20260122_113809387](https://github.com/user-attachments/assets/95410c0a-7218-4ce9-9fc3-254dea4fd9e8)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b250fcfd-4c30-4e3f-a317-a61d0dcbb31f" width="45%" />
+  <img src="https://github.com/user-attachments/assets/95410c0a-7218-4ce9-9fc3-254dea4fd9e8" width="45%" />
+</p>
+
 
 ---
 
