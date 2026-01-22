@@ -44,7 +44,12 @@ Among the main problems that required correction :
 - Stacked Bar Charts: Two separate diagrams showing the overall energy and water consumption per country.
 - Animated Choropleth Map (Projection): To visualize projected trends in water consumption based on rising temperatures (global warming scenarios).
 - Waterfall Chart: Illustrating the potential savings achievable by each country through improvements in water usage efficiency.
-INSERER NOS CROQUIS ICI
+
+Examples of sketches : 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/421ff510-300a-46fe-aaca-b5c50892f5d9" width="45%" />
+  <img src="https://github.com/user-attachments/assets/d63bcb3c-5a4e-4f7b-ad5b-0c2d945233b6" width="45%" />
+</p>
 
 ### **Step 6 - Views coding and storytelling writing**
 **Date** : 21/12/2025 to 14/01/2026
