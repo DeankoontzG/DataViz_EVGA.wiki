@@ -14,4 +14,45 @@ The project will be divided into the following phases, each with its own dedicat
 ### [**Step 2 - Project Scoping Document**](https://github.com/DeankoontzG/DataViz_EVGA/wiki/03-%E2%80%90-Step-2-%E2%80%90-Project-Scoping)
 *EVGA Team*  
 **Date**: 19/11/2025
- **Status**: In Progress
+ **Status**: Completed
+
+### [**Step 3 - Peer Review**](https://github.com/DeankoontzG/DataViz_EVGA/wiki/04-%E2%80%90-Step-3-%E2%80%90-Peer-Review)
+*EVGA Team*
+**Date**: 08/12/2025
+**Status**: Completed
+
+### **Step 4 - Data Cleaning and preparation**
+*EVGA Team*
+**Date** : December 2025
+**Status**: Completed
+Preparatory step of the project : from our data source, we needed to extract and aggregate the pieces of information relevant to the project.
+It was done in [2_data_exploration_improved_V2.ipynb](https://github.com/DeankoontzG/DataViz_EVGA/blob/main/notebooks/2_data_exploration_improved_V2.ipynb) file. 
+Among the main problems that required correction : 
+- **Units** : some units provided by the authors of the dataset were inconsistent. For instance, energy information, supposedly given in TWh, was 1000s of times exceding the worldwide energy consumption. This double check allowed us to understand that the data was most likely given in kWh.
+- **Aggregation Method**: The dataset did not specify the granularity of the records (whether data points referred to a city, a country, or a specific date). We performed an in-depth data exploration to identify these levels of detail, which was essential for accurate aggregation.
+
+### **Step 5 - Project design : choice of the format, what we wanted to say through the project, and decomposition into views**
+*EVGA Team*
+**Date**: 8 to 21/12/2025
+**Status** : Completed
+**What we wanted to show** : Based on the available data, we came to the conclusion that we aimed at giving an understanding of : 
+- Energy consumption of Data Centers, and its distribution amongst countries
+- Associated water impact
+- Climate, and its correlation with energy and water consumption
+**How** : Rather than simply presenting a series of disconnected visualizations, we chose a storytelling approach. This allows us to link the visualizations together into a coherent and easy-to-understand narrative.
+**Breakdown into views** : In order to make it easier to split work between teammembers, we established a list of views we wanted to display : 
+- Choropleth Map: To explore various climate conditions (temperature, wind, etc.), featuring a side-panel line graph that updates specifically for the selected country.
+- Animated Choropleth Map: Representing the seasonal patterns of water consumption and its correlation with climate.
+- 100% Stacked Bar Chart: Displaying the energy mix across different countries.
+- Stacked Bar Charts: Two separate diagrams showing the overall energy and water consumption per country.
+- Animated Choropleth Map (Projection): To visualize projected trends in water consumption based on rising temperatures (global warming scenarios).
+- Waterfall Chart: Illustrating the potential savings achievable by each country through improvements in water usage efficiency.
+INSERER NOS CROQUIS ICI
+
+### **Step 6 - Views coding and storytelling writing**
+**Date** : 21/12/2025 to 14/01/2026
+**Status**: Done
+
+### **Step 7 - Code cleaning and last improvements**
+**Date** : 14/01/2026 to 21/01/2026
+**Status**: Done
