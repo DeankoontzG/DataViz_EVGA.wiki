@@ -17,12 +17,10 @@ The project will be divided into the following phases, each with its own dedicat
  **Status**: Completed
 
 ### [**Step 3 - Peer Review**](https://github.com/DeankoontzG/DataViz_EVGA/wiki/04-%E2%80%90-Step-3-%E2%80%90-Peer-Review)
-*EVGA Team*
 **Date**: 08/12/2025
 **Status**: Completed
 
 ### **Step 4 - Data Cleaning and preparation**
-*EVGA Team* 
 **Date** : December 2025
 **Status**: Completed
 Preparatory step of the project : from our data source, we needed to extract and aggregate the pieces of information relevant to the project.
@@ -32,7 +30,6 @@ Among the main problems that required correction :
 - **Aggregation Method**: The dataset did not specify the granularity of the records (whether data points referred to a city, a country, or a specific date). We performed an in-depth data exploration to identify these levels of detail, which was essential for accurate aggregation.
 
 ### **Step 5 - Project design : choice of the format, what we wanted to say through the project, and decomposition into views**
-*EVGA Team* 
 **Date**: 8 to 21/12/2025
 **Status** : Completed
 **What we wanted to show** : Based on the available data, we came to the conclusion that we aimed at giving an understanding of : 
