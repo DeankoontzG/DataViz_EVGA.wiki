@@ -36,8 +36,7 @@ Keep track of the project progress in this Wiki.
 Document every major step of the project, including data preprocessing, design decisions, challenges faced, and milestones achieved.
 
 
-## Final Deliverables:
-
+## Final Deliverable:
 * A fully interactive dashboard with multiple visualizations that allow users to explore the dataset dynamically.
 
-* A final report documenting our methodology, findings, and conclusions.Welcome to the DataViz_EVGA wiki!
+Welcome to the DataViz_EVGA wiki!
