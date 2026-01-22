@@ -49,7 +49,19 @@ INSERER NOS CROQUIS ICI
 ### **Step 6 - Views coding and storytelling writing**
 **Date** : 21/12/2025 to 14/01/2026
 **Status**: Done
+- Created D3.js v7 base structure (HTML, JS, CSS).
+- Implemented preliminary choropleth map and added tooltip showing detailed energy mix per country.
+- Added interactivity: country selection updates WUE and climate charts dynamically.
+- Designed legends, color scales, and responsive layout.
 
-### **Step 7 - Code cleaning and last improvements**
+### **Step 7 - Iterative peer reviews and improvements**
+**Date** : 21/12/2025 to 14/01/2026
+**Status**: Done
+All views were reviewed by at least 1 team member who didn't implement them. We tried as much as possible to work in an iterative way, inspired from Sprints of the Agile methodology.
+
+### **Step 8 - Code cleaning and last improvements**
 **Date** : 14/01/2026 to 21/01/2026
 **Status**: Done
+- Implementation of the nice-to-have functionalities
+- Finalization of the Wiki (ProgressLog)
+- Cleaning of the repository: removed .DS_Store, .ipynb_checkpoints, and unused assets.
